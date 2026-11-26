@@ -525,6 +525,28 @@ p {
   border: 0;
 }
 
+/* ---------- Skip link (keyboard / screen reader) ---------- */
+.skip-link {
+  position: absolute;
+  top: -60px;
+  left: 1rem;
+  z-index: 10000;
+  padding: 0.6rem 1rem;
+  border-radius: 10px;
+  background: var(--navy, #0b2140);
+  color: #ffffff;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 10px 24px -12px rgba(11, 33, 64, 0.7);
+  transition: top 0.2s ease;
+}
+
+.skip-link:focus {
+  top: 1rem;
+  outline: 3px solid #38bdf8;
+  outline-offset: 2px;
+}
+
 /* ---------- Animations ---------- */
 @keyframes fadeInUp {
   from {

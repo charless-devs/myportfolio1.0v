@@ -65,6 +65,11 @@ export default function App() {
         overflowX: 'hidden',
       }}
     >
+      {/* Keyboard skip link — jumps straight past nav and effects */}
+      <a className="skip-link" href="#main-content">
+        Skip to main content
+      </a>
+
       {/* Soft trailing clay cursor (desktop only) */}
       <CustomCursor />
 
@@ -78,7 +83,7 @@ export default function App() {
       <CommandPalette />
 
       {/* Main Sections */}
-      <main style={{ position: 'relative', zIndex: 1 }}>
+      <main id="main-content" style={{ position: 'relative', zIndex: 1 }}>
         <Hero content={portfolioContent} />
         <About content={portfolioContent} />
         <Skills />
