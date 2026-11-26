@@ -13,3 +13,19 @@ soft-clay 3D aesthetic, an animated cloud backdrop and a floating ID card.
 - **Framer Motion** — page and section animations
 - **Tailwind-free custom CSS** — theme tokens in `src/styles/global.css`
 - **ESLint** — code quality gates
+
+## Features
+
+- **Color moods** — four switchable palettes (sky, night, sunset, forest) stored
+  in `localStorage` and applied through `data-theme`.
+- **⌘K command palette** — jump to any section or trigger actions from the
+  keyboard.
+- **3D ID card** — a react-three-fiber scene with a QR code and profile photo.
+- **Animated backdrop** — drifting cloud grid and floating tech badges, all
+  respecting `prefers-reduced-motion`.
+- **Project case studies** — filterable project cards with a detail dialog.
+- **Contact form** — validated form with accessible error and status messages.
+- **Manager page** — a hidden `/manageraddition` route for editing portfolio
+  content saved to `localStorage`.
+- **Accessibility** — labelled icon buttons, ARIA dialogs, keyboard navigation
+  and reduced-motion fallbacks throughout.
