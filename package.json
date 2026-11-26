@@ -1,7 +1,7 @@
 {
   "name": "myportfolio1.0v",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
   "description": "Interactive 3D developer portfolio of Charles Restan G. Lambuson (React + Vite)",
   "scripts": {
