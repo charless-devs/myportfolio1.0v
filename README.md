@@ -29,3 +29,26 @@ soft-clay 3D aesthetic, an animated cloud backdrop and a floating ID card.
   content saved to `localStorage`.
 - **Accessibility** — labelled icon buttons, ARIA dialogs, keyboard navigation
   and reduced-motion fallbacks throughout.
+
+## Getting started
+
+Requirements: **Node.js 20.19+** (or 22+) and npm.
+
+```bash
+git clone https://github.com/charless-devs/myportfolio1.0v.git
+cd myportfolio1.0v
+npm install
+npm run dev
+```
+
+The dev server starts at `http://localhost:5173` with hot module replacement.
+
+## Scripts
+
+| Command            | Description                                    |
+| ------------------ | ---------------------------------------------- |
+| `npm run dev`      | Start the Vite dev server with HMR             |
+| `npm run build`    | Build the production bundle into `dist/`       |
+| `npm run preview`  | Serve the production build locally             |
+| `npm run lint`     | Run ESLint across the project                  |
+| `npm run check`    | Run lint and build together (used by CI)       |
