@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Redirecting…</title>
+    <script>
+      // Static hosts (GitHub Pages, S3, ...) return this page for deep links
+      // such as /manageraddition, because no file exists at that path.
+      // Remember where the visitor wanted to go, then send them to the app
+      // shell; src/main.jsx restores the path before React renders.
+      (function () {
+        var path =
+          window.location.pathname +
+          window.location.search +
+          window.location.hash;
+        try {
+          sessionStorage.setItem('spa-redirect', path);
+        } catch (err) {
+          // Storage unavailable — the visitor simply lands on the home page.
+        }
+        var segments = window.location.pathname.split('/').slice(0, -1);
+        window.location.replace(segments.join('/') + '/');
+      })();
+    </script>
+  </head>
+  <body>
+    <p>Redirecting to the portfolio…</p>
+  </body>
+</html>
