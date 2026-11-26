@@ -11,9 +11,9 @@ export const DEFAULT_PORTFOLIO_CONTENT = {
   aboutRole: 'BSIT Student & Aspiring Developer',
   aboutBio:
     "I am a Bachelor of Science in Information Technology student with a passion for programming and web development.\n\nI enjoy exploring different technologies, learning new programming languages, and building projects that solve real-world problems.\n\nMy goal is to continuously improve my development skills and become a professional software developer.",
-  profileImage: '/images/charles-profile.png',
+  profileImage: '/images/charles-profile.jpg',
   idCard: {
-    profileImage: '/images/charles-profile.png',
+    profileImage: '/images/charles-profile.jpg',
     organization: 'COMPANY NAME',
     tagline: 'TAGLINE GOES HERE',
     idNumber: 'DEV-2024-001',
