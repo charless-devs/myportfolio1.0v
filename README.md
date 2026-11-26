@@ -80,3 +80,15 @@ The dev server starts at `http://localhost:5173` with hot module replacement.
 ├── vite.config.js
 └── .github/workflows/ci.yml       # lint + build on every push
 ```
+
+## Deployment
+
+The project is a static SPA, so any static host works. On **Vercel** (or
+Netlify) use:
+
+- **Framework preset:** Vite
+- **Build command:** `npm run build`
+- **Output directory:** `dist`
+
+Every push to `main` also runs lint and a production build in GitHub Actions,
+so a broken build fails before it is deployed.
