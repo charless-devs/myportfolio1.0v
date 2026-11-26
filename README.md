@@ -1,16 +1,15 @@
-# React + Vite
+# Charles Restan G. Lambuson — Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Interactive, single-page developer portfolio built with **React 19**, **Vite 8**,
+**Three.js / react-three-fiber** and **Framer Motion**.
 
-Currently, two official plugins are available:
+The site presents Charles's profile, skills, projects and experience with a
+soft-clay 3D aesthetic, an animated cloud backdrop and a floating ID card.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech stack
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **React 19** + **Vite 8** — fast dev server and production builds
+- **Three.js** & **@react-three/fiber** / **@react-three/drei** — 3D scenes
+- **Framer Motion** — page and section animations
+- **Tailwind-free custom CSS** — theme tokens in `src/styles/global.css`
+- **ESLint** — code quality gates
