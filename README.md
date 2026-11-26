@@ -52,3 +52,31 @@ The dev server starts at `http://localhost:5173` with hot module replacement.
 | `npm run preview`  | Serve the production build locally             |
 | `npm run lint`     | Run ESLint across the project                  |
 | `npm run check`    | Run lint and build together (used by CI)       |
+
+## Project structure
+
+```text
+.
+├── index.html                     # document shell, fonts and meta tags
+├── public/                        # static files served from the root
+│   ├── favicon.svg
+│   ├── images/                    # profile photos and QR code
+│   └── files/charles-resume.pdf
+├── src/
+│   ├── main.jsx                   # React entry point
+│   ├── App.jsx                    # theme, loading and page composition
+│   ├── components/                # sections and effects
+│   │   ├── Navbar.jsx             # floating nav + mood selector
+│   │   ├── Hero.jsx / About.jsx   # introduction sections
+│   │   ├── Skills.jsx / Projects.jsx / Experience.jsx
+│   │   ├── Contact.jsx / Footer.jsx
+│   │   ├── IDCard3D.jsx           # react-three-fiber ID card scene
+│   │   ├── ParticleBackground.jsx / CloudBackdrop.jsx
+│   │   ├── CommandPalette.jsx     # ⌘K palette
+│   │   └── ManagerPage.jsx        # content editor at /manageraddition
+│   ├── data/                      # portfolio copy, projects and links
+│   ├── hooks/                     # useScrollProgress
+│   └── styles/                    # global.css and animations.css
+├── vite.config.js
+└── .github/workflows/ci.yml       # lint + build on every push
+```
