@@ -8,6 +8,7 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
+    "check": "eslint . && vite build",
     "preview": "vite preview"
   },
   "dependencies": {
