@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { lazy, Suspense, useEffect, useState } from 'react';
 import LoadingScreen from './components/LoadingScreen';
 import CustomCursor from './components/CustomCursor';
 import ParticleBackground from './components/ParticleBackground';
@@ -12,11 +12,14 @@ import Contact from './components/Contact';
 import Footer from './components/Footer';
 import BackToTop from './components/BackToTop';
 import CommandPalette from './components/CommandPalette';
-import ManagerPage from './components/ManagerPage';
 import {
   loadPortfolioContent,
   PORTFOLIO_CONTENT_KEY,
 } from './data/portfolioContent';
+
+// The manager editor is only reachable at /manageraddition, so keep it out of
+// the main bundle and fetch it on demand.
+const ManagerPage = lazy(() => import('./components/ManagerPage'));
 
 const MOODS = new Set(['sky', 'night', 'sunset', 'forest']);
 
@@ -45,7 +48,15 @@ export default function App() {
   if (isManagerRoute) {
     return (
       <div data-theme={theme}>
-        <ManagerPage content={portfolioContent} onSave={savePortfolioContent} />
+        <Suspense
+          fallback={
+            <div style={{ padding: '40px', textAlign: 'center' }}>
+              Loading editor…
+            </div>
+          }
+        >
+          <ManagerPage content={portfolioContent} onSave={savePortfolioContent} />
+        </Suspense>
       </div>
     );
   }
