@@ -92,3 +92,13 @@ Netlify) use:
 
 Every push to `main` also runs lint and a production build in GitHub Actions,
 so a broken build fails before it is deployed.
+
+## Content manager
+
+Opening **`/manageraddition`** loads a private editor where the profile copy,
+projects, skills and social links can be updated without touching the code.
+
+Edits are stored in the browser under the `portfolio-content` localStorage key
+and are local to that browser. To make a change permanent, apply it in
+`src/data/portfolioContent.js` (or the related files in `src/data/`) and
+commit it.
